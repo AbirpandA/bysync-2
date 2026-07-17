@@ -1,0 +1,18 @@
+{
+  "lastSyncTimestamp": "2026-07-17T07:52:56.848Z",
+  "destLastSha": "c93e5e5137b3e4e374d1029106178973288d5370",
+  "mappings": [
+    {
+      "originalSha": "7810b48fec4f80bc216ff0f862192511b726e46a56517633360b6646ca69acfe",
+      "newSha": "9587015b8d398410bb51a484e068eedd25aa621a",
+      "timestamp": "2026-07-17T07:52:59.956Z",
+      "direction": "origin-to-dest"
+    },
+    {
+      "originalSha": "886e54e23e5bda26498ac1f21c9321ab3887e045b64f3272915f54d5b9c1c1f3",
+      "newSha": "c93e5e5137b3e4e374d1029106178973288d5370",
+      "timestamp": "2026-07-17T07:52:59.956Z",
+      "direction": "origin-to-dest"
+    }
+  ]
+}
